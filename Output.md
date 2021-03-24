@@ -28,6 +28,8 @@ def set_print_result(self, to_print: bool)
 None
 ```
 
+<hr />
+
 
 ### Example
 
@@ -64,6 +66,8 @@ def set_print_detail(self, to_print: bool)
 ```py
 None
 ```
+
+<hr />
 
 
 ### Example
@@ -102,6 +106,8 @@ def set_logging(self, to_log: bool)
 ```py
 None
 ```
+
+<hr />
 
 
 ### Example
@@ -149,6 +155,8 @@ def set_log_fd(self, log_fd)
 ```py
 None
 ```
+
+<hr />
 
 
 ### Example

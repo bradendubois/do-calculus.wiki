@@ -28,6 +28,8 @@ typing.Union[typing.Collection[typing.Union[do.structures.VariableStructures.Var
 <class 'bool'>
 ```
 
+<hr />
+
 
 ## Independent
 

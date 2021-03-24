@@ -24,6 +24,8 @@ typing.Collection[typing.Union[do.structures.VariableStructures.Outcome, do.stru
 <class 'float'>
 ```
 
+<hr />
+
 
 ## Making a Query
 

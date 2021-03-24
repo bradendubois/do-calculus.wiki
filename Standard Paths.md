@@ -26,6 +26,8 @@ typing.Collection[typing.Union[do.structures.VariableStructures.Variable, do.str
 typing.Collection[typing.Sequence[str]]
 ```
 
+<hr />
+
 
 ## Example
 

@@ -28,6 +28,8 @@ typing.Union[typing.Collection[typing.Union[do.structures.VariableStructures.Var
 typing.Collection[typing.Sequence[str]]
 ```
 
+<hr />
+
 
 ## Basic Backdoor Paths
 

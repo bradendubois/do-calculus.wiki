@@ -22,6 +22,8 @@ typing.Union[str, dict, pathlib.Path]
 None
 ```
 
+<hr />
+
 
 ## Loading a Model (Python dictionary)
 

@@ -24,6 +24,8 @@ typing.Collection[typing.Union[do.structures.VariableStructures.Variable, do.str
 typing.Collection[typing.Collection[str]]
 ```
 
+<hr />
+
 
 ## Basic Example
 

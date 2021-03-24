@@ -17,6 +17,8 @@ def joint_distribution_table(self) -> ConditionalProbabilityTable
 <class 'do.structures.ConditionalProbabilityTable.ConditionalProbabilityTable'>
 ```
 
+<hr />
+
 
 ## Example
 
