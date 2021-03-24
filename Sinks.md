@@ -10,6 +10,7 @@ def sinks(self) -> Collection[Vertex]
 
 ### Parameters
 
+**None**
 
 ### Return Value
 

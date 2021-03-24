@@ -10,6 +10,7 @@ def roots(self) -> Collection[Vertex]
 
 ### Parameters
 
+**None**
 
 ### Return Value
 

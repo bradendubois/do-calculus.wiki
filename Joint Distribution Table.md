@@ -10,6 +10,7 @@ def joint_distribution_table(self) -> ConditionalProbabilityTable
 
 ### Parameters
 
+**None**
 
 ### Return Value
 
