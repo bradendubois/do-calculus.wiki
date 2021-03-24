@@ -4,9 +4,9 @@ Basic graph functionality provided from the DAG encoded in the model.
 
 Get all roots in the graph, where a root is defined as a vertex with no parent.
 
-## Function Signature - () -> Collection[Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]]
+## Function Signature - Do.roots
 
-### Return Value
+### Header
 
 ```py
 def roots(self) -> Collection[Vertex]
@@ -41,9 +41,9 @@ roots = do_api.roots()
 
 Get all sinks in the graph, where a sink is defined as vertex with no child.
 
-## Function Signature - () -> Collection[Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]]
+## Function Signature - Do.sinks
 
-### Return Value
+### Header
 
 ```py
 def sinks(self) -> Collection[Vertex]
@@ -78,15 +78,16 @@ sinks = do_api.sinks()
 
 Get the parents of some vertex *v*, where a parent is some vertex *p* such that the edge ``(p, v)`` is in the graph.
 
-## Function Signature - (v: Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]) -> Collection[Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]]
+## Function Signature - Do.parents
 
-### Return Value
+### Header
 
 ```py
 def parents(self, v: Vertex) -> Collection[Vertex]
 ```
 
-- **v** ```py
+- **v** 
+```py
 typing.Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]
 ```
 ### Return Value
@@ -114,15 +115,16 @@ parents = do_api.parents("x")
 
 Get the children of some vertex *v*, where a child is some vertex *c* such that the edge ``(v, c)`` is in the graph.
 
-## Function Signature - (v: Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]) -> Collection[Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]]
+## Function Signature - Do.children
 
-### Return Value
+### Header
 
 ```py
 def children(self, v: Vertex) -> Collection[Vertex]
 ```
 
-- **v** ```py
+- **v** 
+```py
 typing.Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]
 ```
 ### Return Value
@@ -150,15 +152,16 @@ children = do_api.children("x")
 
 Get the ancestors of some vertex *v*, where an ancestor is some vertex *a* such that a directed path ``(a, ..., v)`` is in the graph.
 
-## Function Signature - (v: Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]) -> Collection[Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]]
+## Function Signature - Do.ancestors
 
-### Return Value
+### Header
 
 ```py
 def ancestors(self, v: Vertex) -> Collection[Vertex]
 ```
 
-- **v** ```py
+- **v** 
+```py
 typing.Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]
 ```
 ### Return Value
@@ -186,15 +189,16 @@ ancestors = do_api.ancestors("x")
 
 Get the descendants of some vertex *v*, where a descendant is some vertex *d* such that a directed path ``(v, ..., d)`` is in the graph.
 
-## Function Signature - (v: Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]) -> Collection[Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]]
+## Function Signature - Do.descendants
 
-### Return Value
+### Header
 
 ```py
 def descendants(self, v: Vertex) -> Collection[Vertex]
 ```
 
-- **v** ```py
+- **v** 
+```py
 typing.Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]
 ```
 ### Return Value

@@ -1,8 +1,8 @@
 Get a joint distribution table for all possible combination of outcomes for all variables in the model.
 
-## Function Signature - () -> do.structures.ConditionalProbabilityTable.ConditionalProbabilityTable
+## Function Signature - Do.joint_distribution_table
 
-### Return Value
+### Header
 
 ```py
 def joint_distribution_table(self) -> ConditionalProbabilityTable

@@ -1,20 +1,23 @@
 How to discover backdoor paths between two sets of variables in a given [[Markovian model|Markovian Models]].
 
-## Function Signature - (src: Collection[Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]], dst: Collection[Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]], dcf: Union[Collection[Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]], NoneType]) -> Collection[Sequence[str]]
+## Function Signature - Do.backdoor_paths
 
-### Return Value
+### Header
 
 ```py
 def backdoor_paths(self, src: Collection[Vertex], dst: Collection[Vertex], dcf: Optional[Collection[Vertex]]) -> Collection[Sequence[str]]
 ```
 
-- **src** ```py
+- **src** 
+```py
 typing.Collection[typing.Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]]
 ```
-- **dst** ```py
+- **dst** 
+```py
 typing.Collection[typing.Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]]
 ```
-- **dcf** ```py
+- **dcf** 
+```py
 typing.Union[typing.Collection[typing.Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]], NoneType]
 ```
 ### Return Value

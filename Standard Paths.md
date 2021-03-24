@@ -2,18 +2,20 @@ Get traditional, directed paths from the *DAG* encoded in the model.
 
 This includes all standard, directed paths as well-defined in graph terminology, and explicitly does **not** include any backdoor paths.
 
-## Function Signature - (src: Collection[Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]], dst: Collection[Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]]) -> Collection[Sequence[str]]
+## Function Signature - Do.standard_paths
 
-### Return Value
+### Header
 
 ```py
 def standard_paths(self, src: Collection[Vertex], dst: Collection[Vertex]) -> Collection[Sequence[str]]
 ```
 
-- **src** ```py
+- **src** 
+```py
 typing.Collection[typing.Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]]
 ```
-- **dst** ```py
+- **dst** 
+```py
 typing.Collection[typing.Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]]
 ```
 ### Return Value

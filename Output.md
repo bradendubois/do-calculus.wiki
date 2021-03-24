@@ -8,15 +8,16 @@ Here, we will make clear *two* categorizations of output:
 
 Set whether to print the result of an API call to standard output. 
 
-## Function Signature - (to_print: bool)
+## Function Signature - Do.set_print_result
 
-### Return Value
+### Header
 
 ```py
 def set_print_result(self, to_print: bool)
 ```
 
-- **to_print** ```py
+- **to_print** 
+```py
 <class 'bool'>
 ```
 ### Return Value
@@ -42,15 +43,16 @@ do_api.set_print_result(True)
 
 Set whether to print the detail of an API call to standard output.
 
-## Function Signature - (to_print: bool)
+## Function Signature - Do.set_print_detail
 
-### Return Value
+### Header
 
 ```py
 def set_print_detail(self, to_print: bool)
 ```
 
-- **to_print** ```py
+- **to_print** 
+```py
 <class 'bool'>
 ```
 ### Return Value
@@ -77,15 +79,16 @@ Set whether to log results and details to some file descriptor.
 
 Requires a file descriptor to have been set when [[instantiating the API|Loading a Model]], or [explicitly set](#set-log-fd). 
 
-## Function Signature - (to_log: bool)
+## Function Signature - Do.set_logging
 
-### Return Value
+### Header
 
 ```py
 def set_logging(self, to_log: bool)
 ```
 
-- **to_log** ```py
+- **to_log** 
+```py
 <class 'bool'>
 ```
 ### Return Value
@@ -121,15 +124,16 @@ f.close()
 
 Set an open file descriptor as the file descriptor to write to.
 
-## Function Signature - (log_fd)
+## Function Signature - Do.set_log_fd
 
-### Return Value
+### Header
 
 ```py
 def set_log_fd(self, log_fd)
 ```
 
-- **log_fd** ```py
+- **log_fd** 
+```py
 <class 'inspect._empty'>
 ```
 ### Return Value
