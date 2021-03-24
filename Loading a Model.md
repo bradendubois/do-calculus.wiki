@@ -2,21 +2,21 @@ How to load a model into an instance of the API.
 
 All examples will be using the model from [[Markovian Models]].
 
-## Function Signature - load_model
+## Function Signature - (data: Union[str, dict, pathlib.Path])
 
-### Header
-
-```py
-   def load_model(self, data: Union[str, dict, Path])
-```
-
-### Parameters
-
-- **data**: ``typing.Union[str, dict, pathlib.Path]``
 ### Return Value
 
 ```py
-<class 'inspect._empty'>
+def load_model(self, data: Union[str, dict, Path])
+```
+
+- **data** ```py
+typing.Union[str, dict, pathlib.Path]
+```
+### Return Value
+
+```py
+None
 ```
 
 

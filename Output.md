@@ -8,21 +8,21 @@ Here, we will make clear *two* categorizations of output:
 
 Set whether to print the result of an API call to standard output. 
 
-## Function Signature - set_print_result
+## Function Signature - (to_print: bool)
 
-### Header
-
-```py
-   def set_print_result(self, to_print: bool)
-```
-
-### Parameters
-
-- **to_print**: ``<class 'bool'>``
 ### Return Value
 
 ```py
-<class 'inspect._empty'>
+def set_print_result(self, to_print: bool)
+```
+
+- **to_print** ```py
+<class 'bool'>
+```
+### Return Value
+
+```py
+None
 ```
 
 
@@ -42,21 +42,21 @@ do_api.set_print_result(True)
 
 Set whether to print the detail of an API call to standard output.
 
-## Function Signature - set_print_detail
+## Function Signature - (to_print: bool)
 
-### Header
-
-```py
-   def set_print_detail(self, to_print: bool)
-```
-
-### Parameters
-
-- **to_print**: ``<class 'bool'>``
 ### Return Value
 
 ```py
-<class 'inspect._empty'>
+def set_print_detail(self, to_print: bool)
+```
+
+- **to_print** ```py
+<class 'bool'>
+```
+### Return Value
+
+```py
+None
 ```
 
 
@@ -77,21 +77,21 @@ Set whether to log results and details to some file descriptor.
 
 Requires a file descriptor to have been set when [[instantiating the API|Loading a Model]], or [explicitly set](#set-log-fd). 
 
-## Function Signature - set_logging
+## Function Signature - (to_log: bool)
 
-### Header
-
-```py
-   def set_logging(self, to_log: bool)
-```
-
-### Parameters
-
-- **to_log**: ``<class 'bool'>``
 ### Return Value
 
 ```py
-<class 'inspect._empty'>
+def set_logging(self, to_log: bool)
+```
+
+- **to_log** ```py
+<class 'bool'>
+```
+### Return Value
+
+```py
+None
 ```
 
 
@@ -121,21 +121,21 @@ f.close()
 
 Set an open file descriptor as the file descriptor to write to.
 
-## Function Signature - set_log_fd
+## Function Signature - (log_fd)
 
-### Header
-
-```py
-   def set_log_fd(self, log_fd)
-```
-
-### Parameters
-
-- **log_fd**: ``<class 'inspect._empty'>``
 ### Return Value
 
 ```py
+def set_log_fd(self, log_fd)
+```
+
+- **log_fd** ```py
 <class 'inspect._empty'>
+```
+### Return Value
+
+```py
+None
 ```
 
 

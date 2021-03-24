@@ -1,17 +1,19 @@
 How to measure probabilities using the **Do** API.
 
-## Function Signature - p
+## Function Signature - (y: Collection[do.structures.VariableStructures.Outcome], x: Collection[Union[do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention]]) -> float
 
-### Header
+### Return Value
 
 ```py
-   def p(self, y: Collection[Outcome], x: Collection[Union[Outcome, Intervention]]) -> float
+def p(self, y: Collection[Outcome], x: Collection[Union[Outcome, Intervention]]) -> float
 ```
 
-### Parameters
-
-- **y**: ``typing.Collection[do.structures.VariableStructures.Outcome]``
-- **x**: ``typing.Collection[typing.Union[do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention]]``
+- **y** ```py
+typing.Collection[do.structures.VariableStructures.Outcome]
+```
+- **x** ```py
+typing.Collection[typing.Union[do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention]]
+```
 ### Return Value
 
 ```py
