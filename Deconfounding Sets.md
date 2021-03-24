@@ -1,6 +1,23 @@
-# Deconfounding Sets
-
 Finding all deconfounding sets between two sets of vertices.
+
+## Function Signature - deconfounding_sets
+
+### Header
+
+```py
+   def deconfounding_sets(self, src: Collection[Vertex], dst: Collection[Vertex]) -> Collection[Collection[str]]
+```
+
+### Parameters
+
+- **src**: ``typing.Collection[typing.Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]]``
+- **dst**: ``typing.Collection[typing.Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]]``
+### Return Value
+
+```py
+typing.Collection[typing.Collection[str]]
+```
+
 
 ## Basic Example
 
@@ -28,8 +45,7 @@ for deconfounding_set in dcf:
 
 ## Usage of Deconfounding Sets
 
-Finding a deconfounding set can be helpful, but any [[probability queries involving interventions|Probability Queries]] automatically handles deconfounding. An easy check to verify each deconfounding set:
-
+Finding a deconfounding set can be helpful, but any [[probability queries involving interventions|Probability Queries]] automatically handle deconfounding. An easy check to verify each deconfounding set:
 
 ```python
 from do.API import Do

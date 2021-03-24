@@ -1,0 +1,217 @@
+Basic graph functionality provided from the DAG encoded in the model.
+
+## Roots
+
+Get all roots in the graph, where a root is defined as a vertex with no parent.
+
+## Function Signature - roots
+
+### Header
+
+```py
+   def roots(self) -> Collection[Vertex]
+```
+
+### Parameters
+
+
+### Return Value
+
+```py
+typing.Collection[typing.Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]]
+```
+
+
+### Example
+
+```python
+from do.API import Do
+
+model = "models/model1.yml"
+do_api = Do(model)
+
+roots = do_api.roots()
+```
+
+**Important**
+- The roots are always returned as a collection of vertices.
+
+## Sinks
+
+Get all sinks in the graph, where a sink is defined as vertex with no child.
+
+## Function Signature - sinks
+
+### Header
+
+```py
+   def sinks(self) -> Collection[Vertex]
+```
+
+### Parameters
+
+
+### Return Value
+
+```py
+typing.Collection[typing.Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]]
+```
+
+
+### Example
+
+```python
+from do.API import Do
+
+model = "models/model1.yml"
+do_api = Do(model)
+
+sinks = do_api.sinks()
+```
+
+**Important**
+- The sinks are always returned as a collection of vertices.
+
+## Parents
+
+Get the parents of some vertex *v*, where a parent is some vertex *p* such that the edge ``(p, v)`` is in the graph.
+
+## Function Signature - parents
+
+### Header
+
+```py
+   def parents(self, v: Vertex) -> Collection[Vertex]
+```
+
+### Parameters
+
+- **v**: ``typing.Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]``
+### Return Value
+
+```py
+typing.Collection[typing.Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]]
+```
+
+
+### Example
+
+```python
+from do.API import Do
+
+model = "models/model1.yml"
+do_api = Do(model)
+
+parents = do_api.parents("x")
+```
+
+**Important**
+- The parents are always returned as a (possibly **empty**) collection of vertices.
+
+## Children
+
+Get the children of some vertex *v*, where a child is some vertex *c* such that the edge ``(v, c)`` is in the graph.
+
+## Function Signature - children
+
+### Header
+
+```py
+   def children(self, v: Vertex) -> Collection[Vertex]
+```
+
+### Parameters
+
+- **v**: ``typing.Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]``
+### Return Value
+
+```py
+typing.Collection[typing.Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]]
+```
+
+
+### Example
+
+```python
+from do.API import Do
+
+model = "models/model1.yml"
+do_api = Do(model)
+
+children = do_api.children("x")
+```
+
+**Important**
+- The children are always returned as a (possibly **empty**) collection of vertices.
+
+## Ancestors
+
+Get the ancestors of some vertex *v*, where an ancestor is some vertex *a* such that a directed path ``(a, ..., v)`` is in the graph.
+
+## Function Signature - ancestors
+
+### Header
+
+```py
+   def ancestors(self, v: Vertex) -> Collection[Vertex]
+```
+
+### Parameters
+
+- **v**: ``typing.Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]``
+### Return Value
+
+```py
+typing.Collection[typing.Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]]
+```
+
+
+### Example
+
+```python
+from do.API import Do
+
+model = "models/model1.yml"
+do_api = Do(model)
+
+ancestors = do_api.ancestors("x")
+```
+
+**Important**
+- The ancestors are always returned as a (possibly **empty**) collection of vertices.
+
+## Descendants
+
+Get the descendants of some vertex *v*, where a descendant is some vertex *d* such that a directed path ``(v, ..., d)`` is in the graph.
+
+## Function Signature - descendants
+
+### Header
+
+```py
+   def descendants(self, v: Vertex) -> Collection[Vertex]
+```
+
+### Parameters
+
+- **v**: ``typing.Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]``
+### Return Value
+
+```py
+typing.Collection[typing.Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]]
+```
+
+
+### Example
+
+```python
+from do.API import Do
+
+model = "models/model1.yml"
+do_api = Do(model)
+
+descendants = do_api.descendants("x")
+```
+
+**Important**
+- The descendants are always returned as a (possibly **empty**) collection of vertices.
