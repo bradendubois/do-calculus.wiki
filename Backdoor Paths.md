@@ -8,15 +8,17 @@ How to discover backdoor paths between two sets of variables in a given [[Markov
 def backdoor_paths(self, src: Collection[Vertex], dst: Collection[Vertex], dcf: Optional[Collection[Vertex]]) -> Collection[Sequence[str]]
 ```
 
-- **src** 
+### Parameters
+
+#### src
 ```py
 typing.Collection[typing.Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]]
 ```
-- **dst** 
+#### dst
 ```py
 typing.Collection[typing.Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]]
 ```
-- **dcf** 
+#### dcf
 ```py
 typing.Union[typing.Collection[typing.Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]], NoneType]
 ```

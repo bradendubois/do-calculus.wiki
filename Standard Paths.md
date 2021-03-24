@@ -10,11 +10,13 @@ This includes all standard, directed paths as well-defined in graph terminology,
 def standard_paths(self, src: Collection[Vertex], dst: Collection[Vertex]) -> Collection[Sequence[str]]
 ```
 
-- **src** 
+### Parameters
+
+#### src
 ```py
 typing.Collection[typing.Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]]
 ```
-- **dst** 
+#### dst
 ```py
 typing.Collection[typing.Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]]
 ```

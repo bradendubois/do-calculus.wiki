@@ -8,11 +8,13 @@ How to measure probabilities using the **Do** API.
 def p(self, y: Collection[Outcome], x: Collection[Union[Outcome, Intervention]]) -> float
 ```
 
-- **y** 
+### Parameters
+
+#### y
 ```py
 typing.Collection[do.structures.VariableStructures.Outcome]
 ```
-- **x** 
+#### x
 ```py
 typing.Collection[typing.Union[do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention]]
 ```

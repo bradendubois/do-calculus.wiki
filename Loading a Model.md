@@ -10,7 +10,9 @@ All examples will be using the model from [[Markovian Models]].
 def load_model(self, data: Union[str, dict, Path])
 ```
 
-- **data** 
+### Parameters
+
+#### data
 ```py
 typing.Union[str, dict, pathlib.Path]
 ```

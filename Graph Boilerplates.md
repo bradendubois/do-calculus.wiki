@@ -14,7 +14,6 @@ def roots(self) -> Collection[Vertex]
 
 ### Parameters
 
-**None**
 
 ### Return Value
 
@@ -51,7 +50,6 @@ def sinks(self) -> Collection[Vertex]
 
 ### Parameters
 
-**None**
 
 ### Return Value
 
@@ -86,7 +84,9 @@ Get the parents of some vertex *v*, where a parent is some vertex *p* such that 
 def parents(self, v: Vertex) -> Collection[Vertex]
 ```
 
-- **v** 
+### Parameters
+
+#### v
 ```py
 typing.Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]
 ```
@@ -123,7 +123,9 @@ Get the children of some vertex *v*, where a child is some vertex *c* such that 
 def children(self, v: Vertex) -> Collection[Vertex]
 ```
 
-- **v** 
+### Parameters
+
+#### v
 ```py
 typing.Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]
 ```
@@ -160,7 +162,9 @@ Get the ancestors of some vertex *v*, where an ancestor is some vertex *a* such 
 def ancestors(self, v: Vertex) -> Collection[Vertex]
 ```
 
-- **v** 
+### Parameters
+
+#### v
 ```py
 typing.Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]
 ```
@@ -197,7 +201,9 @@ Get the descendants of some vertex *v*, where a descendant is some vertex *d* su
 def descendants(self, v: Vertex) -> Collection[Vertex]
 ```
 
-- **v** 
+### Parameters
+
+#### v
 ```py
 typing.Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]
 ```
