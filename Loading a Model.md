@@ -7,14 +7,14 @@ All examples will be using the model from [[Markovian Models]].
 ### Header
 
 ```py
-def load_model(self, data: Union[str, dict, Path])
+def load_model(self, data: Union[str, bytes, dict, Path])
 ```
 
 ### Parameters
 
 #### data
 ```py
-typing.Union[str, dict, pathlib.Path]
+typing.Union[str, bytes, dict, pathlib.Path]
 ```
 ### Return Value
 

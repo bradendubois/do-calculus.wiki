@@ -13,7 +13,7 @@ Set whether to print the result of an API call to standard output.
 ### Header
 
 ```py
-def set_print_result(self, to_print: bool)
+def set_print_result(self, to_print: bool = True)
 ```
 
 ### Parameters
@@ -43,6 +43,8 @@ do_api.set_print_result(True)
 # queries here...
 ```
 
+<hr />
+
 ## Print Detail
 
 Set whether to print the detail of an API call to standard output.
@@ -52,7 +54,7 @@ Set whether to print the detail of an API call to standard output.
 ### Header
 
 ```py
-def set_print_detail(self, to_print: bool)
+def set_print_detail(self, to_print: bool = True)
 ```
 
 ### Parameters
@@ -81,6 +83,8 @@ do_api.set_print_detail(True)
 # queries here...
 ```
 
+<hr />
+
 ## Set Logging
 
 Set whether to log results and details to some file descriptor.
@@ -92,7 +96,7 @@ Requires a file descriptor to have been set when [[instantiating the API|Loading
 ### Header
 
 ```py
-def set_logging(self, to_log: bool)
+def set_logging(self, to_log: bool = True)
 ```
 
 ### Parameters
@@ -116,7 +120,6 @@ None
 from pathlib import Path
 from do.API import Do
 
-
 file = Path("output/model1-output")
 f = file.open("w")
 
@@ -132,6 +135,8 @@ f.close()
 **Important**
 - If logging is enabled, What is written to the file descriptor set will be all results and details will be written to the file, regardless of settings for whether to *print* results and/or details.
 
+<hr />
+
 ## Set Log FD
 
 Set an open file descriptor as the file descriptor to write to.
@@ -141,14 +146,14 @@ Set an open file descriptor as the file descriptor to write to.
 ### Header
 
 ```py
-def set_log_fd(self, log_fd)
+def set_log_fd(self, log_fd: Optional[TextIO] = None)
 ```
 
 ### Parameters
 
 #### log_fd
 ```py
-<class 'inspect._empty'>
+typing.Union[typing.TextIO, NoneType]
 ```
 ### Return Value
 
@@ -178,4 +183,4 @@ f.close()
 ```
 
 **Important**
-- For this, *any* open file descriptor can be given, as long the file descriptor object given *has write permission*, and supports a ``.write()`` method that **takes a string as input**.
+- For this, *any* open file descriptor can be given, as long as the file descriptor object given *has write permission*, and supports a ``.write()`` method that **takes a string as input**.

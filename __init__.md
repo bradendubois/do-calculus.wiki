@@ -5,30 +5,30 @@ How to instantiate the **Do** API.
 ### Header
 
 ```py
-def __init__(self, model: Union[str, dict, Path], print_detail=False, print_result=False, log=False, log_fd=None)
+def __init__(self, model: Optional[Union[str, bytes, dict, Path]] = None
 ```
 
 ### Parameters
 
 #### model
 ```py
-typing.Union[str, dict, pathlib.Path]
+typing.Union[str, bytes, dict, pathlib.Path, NoneType]
 ```
 #### print_detail
 ```py
-<class 'inspect._empty'>
+<class 'bool'>
 ```
 #### print_result
 ```py
-<class 'inspect._empty'>
+<class 'bool'>
 ```
 #### log
 ```py
-<class 'inspect._empty'>
+<class 'bool'>
 ```
 #### log_fd
 ```py
-<class 'inspect._empty'>
+typing.Union[typing.TextIO, NoneType]
 ```
 ### Return Value
 
