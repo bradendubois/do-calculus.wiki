@@ -5,7 +5,7 @@ Get the children of some vertex *v*, where a child is some vertex *c* such that 
 ### Header
 
 ```py
-def children(self, v: Vertex) -> Collection[Vertex]
+def (v: Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]) -> Collection[Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]]
 ```
 
 ### Parameters

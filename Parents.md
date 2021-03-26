@@ -5,7 +5,7 @@ Get the parents of some vertex *v*, where a parent is some vertex *p* such that 
 ### Header
 
 ```py
-def parents(self, v: Vertex) -> Collection[Vertex]
+def (v: Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]) -> Collection[Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]]
 ```
 
 ### Parameters

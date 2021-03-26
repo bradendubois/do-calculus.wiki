@@ -11,7 +11,7 @@ Getting a topological ordering of the model.
 ### Header
 
 ```py
-def topology(self) -> Sequence[Vertex]
+def () -> Sequence[Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]]
 ```
 
 ### Parameters
@@ -54,7 +54,7 @@ Get the position of some vertex in the model in its topological ordering.
 ### Header
 
 ```py
-def topology_position(self, v: Vertex) -> int
+def (v: Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]) -> int
 ```
 
 ### Parameters

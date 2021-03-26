@@ -13,7 +13,7 @@ Set whether to print the result of an API call to standard output.
 ### Header
 
 ```py
-def set_print_result(self, to_print: bool = True)
+def (to_print: bool = True)
 ```
 
 ### Parameters
@@ -54,7 +54,7 @@ Set whether to print the detail of an API call to standard output.
 ### Header
 
 ```py
-def set_print_detail(self, to_print: bool = True)
+def (to_print: bool = True)
 ```
 
 ### Parameters
@@ -96,7 +96,7 @@ Requires a file descriptor to have been set when [[instantiating the API|Loading
 ### Header
 
 ```py
-def set_logging(self, to_log: bool = True)
+def (to_log: bool = True)
 ```
 
 ### Parameters
@@ -146,7 +146,7 @@ Set an open file descriptor as the file descriptor to write to.
 ### Header
 
 ```py
-def set_log_fd(self, log_fd: Optional[TextIO] = None)
+def (log_fd: Union[TextIO, NoneType] = None)
 ```
 
 ### Parameters

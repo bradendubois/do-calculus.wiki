@@ -5,7 +5,7 @@ Get all sinks in the graph, where a sink is defined as vertex with no child.
 ### Header
 
 ```py
-def sinks(self) -> Collection[Vertex]
+def () -> Collection[Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]]
 ```
 
 ### Parameters

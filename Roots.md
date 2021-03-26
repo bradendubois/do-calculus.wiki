@@ -5,7 +5,7 @@ Get all roots in the graph, where a root is defined as a vertex with no parent.
 ### Header
 
 ```py
-def roots(self) -> Collection[Vertex]
+def () -> Collection[Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]]
 ```
 
 ### Parameters

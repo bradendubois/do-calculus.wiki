@@ -5,7 +5,7 @@ Finding all deconfounding sets between two sets of vertices.
 ### Header
 
 ```py
-def deconfounding_sets(self, src: Collection[Vertex], dst: Collection[Vertex]) -> Collection[Collection[str]]
+def (src: Collection[Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]], dst: Collection[Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]]) -> Collection[Collection[str]]
 ```
 
 ### Parameters

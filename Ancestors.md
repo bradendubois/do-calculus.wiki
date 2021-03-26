@@ -5,7 +5,7 @@ Get the ancestors of some vertex *v*, where an ancestor is some vertex *a* such 
 ### Header
 
 ```py
-def ancestors(self, v: Vertex) -> Collection[Vertex]
+def (v: Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]) -> Collection[Union[do.structures.VariableStructures.Variable, do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention, str]]
 ```
 
 ### Parameters

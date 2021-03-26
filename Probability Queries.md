@@ -5,7 +5,7 @@ How to measure probabilities using the **Do** API.
 ### Header
 
 ```py
-def p(self, y: Collection[Outcome], x: Optional[Collection[Union[Outcome, Intervention]]] = None) -> float
+def (y: Collection[do.structures.VariableStructures.Outcome], x: Union[Collection[Union[do.structures.VariableStructures.Outcome, do.structures.VariableStructures.Intervention]], NoneType] = None) -> float
 ```
 
 ### Parameters

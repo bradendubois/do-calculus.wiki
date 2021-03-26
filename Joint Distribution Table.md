@@ -5,7 +5,7 @@ Get a joint distribution table for all possible combination of outcomes for all 
 ### Header
 
 ```py
-def joint_distribution_table(self) -> ConditionalProbabilityTable
+def () -> do.structures.ConditionalProbabilityTable.ConditionalProbabilityTable
 ```
 
 ### Parameters

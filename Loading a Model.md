@@ -7,7 +7,7 @@ All examples will be using the model from [[Markovian Models]].
 ### Header
 
 ```py
-def load_model(self, data: Union[str, bytes, dict, Path])
+def (data: Union[str, bytes, dict, pathlib.Path])
 ```
 
 ### Parameters
